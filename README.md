@@ -6,4 +6,4 @@ Proyecto practico para Informatica, Modulo 2. Era un proyecto que quedo desorden
 Abrir el archivo index.html en el navegador.
 
 ## Autora
-Esmeralda Luz - IES N 11 Jujuy
+Esmeralda Echenique - IES N 11 Jujuy
